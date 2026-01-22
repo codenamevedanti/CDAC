@@ -1,0 +1,15 @@
+package com.demo.beans;
+
+public class Movie {
+   private String mnane;
+   private int mid;
+   private String language;
+   private double collection;
+   private long realaeseyr;
+   public Movie() {
+	super();
+   }
+   
+   
+   
+}

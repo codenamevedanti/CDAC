@@ -1,0 +1,54 @@
+package com.demo.test;
+
+import java.util.List;
+import java.util.Map;
+import java.util.Scanner;
+import java.util.Set;
+
+import com.demo.beans.Movie;
+import com.demo.service.MovieService;
+import com.demo.service.MovieServiceImpl;
+
+public class TestMovie {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Scanner sc=new Scanner (System.in);
+		MovieService mservice=new MovieServiceImpl();
+		int choice=0;
+		do {
+			System.out.println("1.Add a movie \n 2.Display all movies \n 3.Delete a movie id");
+			System.out.println("4.Display movie by language ");
+			System.out.println("5.Exit");
+			System.out.println("Enter your choice:");
+			choice=sc.nextInt();
+			switch(choice) {
+			case 1: 
+				boolean status=mservice.addnewmovie();
+				if(status)
+					System.out.println("Movie  added successfully.");
+				else
+					System.out.println("Movie not added.");
+				
+			case 2: Map<Integer,Movie> omap=mservice.displayAll();
+			       Set<Integer> keys=omap.keySet();
+			       keys.forEach(m->System.out.println(m+"----->"+omap.get(m)));
+			       
+			case 3:
+				System.out.println("Enter movie id:");
+				int mid=sc.nextInt();
+				boolean status=mservice.deleteById(mid);
+				if(status)
+					System.out.println("Movie deleted succesfully.");
+				else
+					System.out.println("Movie not deleted.");
+				
+			
+			}
+			
+		}while(choice != 5);
+		
+	}
+
+}

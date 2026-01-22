@@ -1,0 +1,13 @@
+package com.demo.dao;
+
+import com.demo.beans.Movie;
+
+public class MovieDaoImpl implements MovieDao{
+
+	@Override
+	public boolean save(Movie m) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+}

@@ -1,0 +1,9 @@
+package com.demo.dao;
+
+import com.demo.beans.Movie;
+
+public interface MovieDao {
+
+	boolean save(Movie m);
+
+}

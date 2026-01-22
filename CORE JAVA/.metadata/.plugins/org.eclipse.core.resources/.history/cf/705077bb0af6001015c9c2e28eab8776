@@ -1,0 +1,28 @@
+package com.demo.service;
+
+import java.util.Scanner;
+
+import com.demo.dao.MovieDao;
+
+public class MovieServiceImpl implements MovieService{
+  private MovieDao mdao;
+	@Override
+	public boolean addnewmovie() {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the movie name:");
+		String mname=sc.next();
+		
+		System.out.println("Enter tye movie id:");
+		int pid=sc.nextInt();
+		
+		System.out.println("Enter the movie language:");
+		String lang=sc.next();
+		
+		System.out.println("Enter the movie collection:");
+		double collectuion=sc.nextDouble();
+		
+		System.out.println("Enter the movie release year:");
+		long yr=sc.nextLong();
+	}
+
+}

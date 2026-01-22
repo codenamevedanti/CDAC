@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+  http://www.springframework.org/schema/beans
+https://www.springframework.org/schema/beans/spring-beans.xsd
+  http://www.springframework.org/schema/context
+https://www.springframework.org/schema/context/spring-context.xsd">
+
+<bean id="p1" class="com.demo.beans.Players"  autowire="byName">
+<property name="pid" value="1001"></property>
+<property name="pname" value="Mahesh"></property>
+<property name="sport" value="Soccer"></property>
+<property name="score" value="4"></property>
+<property   name="acc"  ref="a1"></property>
+</bean>
+
+<bean id="p2" class="com.demo.beans.Players"  autowire="byName">
+<property name="pid" value="1002"></property>
+<property name="pname" value="Raghav"></property>
+<property name="sport" value="Volleyball"></property>
+<property name="score" value="6"></property>
+<property   name="acc"  ref="a2"></property>
+</bean>
+
+<bean id="a2"  class="com.demo.beans.Account"  autowire="byName">
+<property name="account_no" value="126578"></property>
+<property name="Bank_name" value="SBI"></property>
+<property name="branch_city" value="Thane"></property>
+</bean>
+
+<bean id="a1"  class="com.demo.beans.Account"  autowire="byName">
+<property name="account_no" value="990998"></property>
+<property name="Bank_name" value="Axis Bank"></property>
+<property name="branch_city" value="Raigad"></property>
+</bean>
+</beans>

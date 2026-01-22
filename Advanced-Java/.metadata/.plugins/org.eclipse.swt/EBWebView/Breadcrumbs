@@ -1,0 +1,93 @@
+0:34:50 Tab8 StartNav53 #typed
+0:34:50 Tab8 FinishNav53
+0:34:50 Tab8 PageLoad
+0:34:52 Tab8 StartNav54 #typed
+0:34:52 Tab8 FinishNav54
+0:34:52 Tab8 PageLoad
+0:34:53 Tab8 StartNav55 #typed
+0:34:53 Tab8 FinishNav55
+0:34:53 Tab8 PageLoad
+0:34:57 Tab8 StartNav56 #typed
+0:34:57 Tab8 FinishNav56
+0:34:57 Tab8 PageLoad
+0:34:59 Tab8 StartNav57 #typed
+0:34:59 Tab8 FinishNav57
+0:34:59 Tab8 PageLoad
+0:35:01 Tab8 StartNav58 #typed
+0:35:01 Tab8 FinishNav58
+0:35:01 Tab8 PageLoad
+0:35:09 Tab8 StartNav59 #typed
+0:35:09 Tab8 FinishNav59
+0:35:09 Tab8 PageLoad
+0:35:10 Tab8 StartNav60 #typed
+0:35:10 Tab8 FinishNav60
+0:35:10 Tab8 PageLoad
+0:35:12 Tab8 StartNav61 #typed
+0:35:12 Tab8 FinishNav61
+0:35:12 Tab8 PageLoad
+0:35:13 Tab8 StartNav62 #typed
+0:35:13 Tab8 FinishNav62
+0:35:13 Tab8 PageLoad
+0:35:15 Tab8 StartNav63 #typed
+0:35:15 Tab8 FinishNav63
+0:35:15 Tab8 PageLoad
+0:35:18 Tab8 StartNav64 #typed
+0:35:18 Tab8 FinishNav64
+0:35:18 Tab8 PageLoad
+0:35:46 Tab8 StartNav65 #typed
+0:35:46 Tab8 FinishNav65
+0:35:46 Tab8 PageLoad
+0:36:04 Tab8 StartNav66 #typed
+0:36:04 Tab8 FinishNav66
+0:36:04 Tab8 PageLoad
+0:36:44 Tab8 StartNav67 #typed
+0:36:44 Tab8 FinishNav67
+0:36:44 Tab8 PageLoad
+0:36:46 Tab8 StartNav68 #typed
+0:36:46 Tab8 FinishNav68
+0:36:46 Tab8 PageLoad
+0:36:52 Tab8 StartNav69 #typed
+0:36:52 Tab8 FinishNav69
+0:36:52 Tab8 PageLoad
+0:37:53 Tab8 StartNav70 #typed
+0:37:53 Tab8 FinishNav70
+0:37:53 Tab8 PageLoad
+0:41:02 Microsoft.NewBrowser_Popup
+0:41:02 Microsoft.BrowserList.AddBrowser
+0:41:02 Browser9 Insert active Tab9 at 0
+0:41:02 Tab9 StartNav71 #auto_toplevel
+0:41:02 Tab9 FinishNav71
+0:41:02 Tab9 PageLoad
+0:41:02 Tab9 StartNav72 #typed
+0:41:02 Tab9 FinishNav72 ERR_ABORTED
+0:41:02 Tab9 StartNav73 #typed
+0:41:02 Tab9 FinishNav73
+0:41:02 Tab9 PageLoad
+0:41:02 Tab9 StartNav74 #typed
+0:41:02 Tab9 FinishNav74
+0:41:02 Tab9 PageLoad
+0:44:35 Tab9 StartNav75 #typed
+0:44:35 Tab9 FinishNav75
+0:44:35 Tab9 PageLoad
+0:52:27 Tab8 StartNav76 #typed
+0:52:27 Tab8 FinishNav76
+0:52:27 Tab8 PageLoad
+0:52:48 Tab8 StartNav77 #typed
+0:52:48 Tab8 FinishNav77
+0:52:48 Tab8 PageLoad
+0:53:04 Tab8 StartNav78 #typed
+0:53:04 Tab8 FinishNav78
+0:53:04 Tab8 PageLoad
+0:57:16 Tab8 StartNav79 #typed
+0:57:16 Tab8 FinishNav79
+0:57:16 Tab8 PageLoad
+0:58:19 Tab8 StartNav80 #typed
+0:58:19 Tab8 FinishNav80
+0:58:19 Tab8 PageLoad
+0:59:15 Tab8 StartNav81 #typed
+0:59:15 Tab8 FinishNav81
+0:59:15 Tab8 PageLoad
+0:59:33 Tab8 StartNav82 #typed
+0:59:33 Tab8 FinishNav82
+0:59:33 Tab8 PageLoad
+1:16:56 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

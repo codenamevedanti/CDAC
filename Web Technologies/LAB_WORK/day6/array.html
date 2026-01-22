@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Data</title>
+</head>
+<body>
+    <h1>Hello</h1>
+
+    <!-- Textarea for input -->
+    <textarea id="t1" rows="5" cols="30" placeholder="Enter data line by line"></textarea><br><br>
+
+    <!-- Input for number of rows -->
+    <input type="number" id="numrows" placeholder="Number of rows to display"><br><br>
+
+    <!-- Button to trigger display -->
+    <button onclick="displayData()">Submit</button>
+
+    <!-- Output container -->
+    <div id="Output"></div>
+
+    <script>
+        function displayData() {
+            let data = document.getElementById("t1").value;
+            let numrows = parseInt(document.getElementById("numrows").value);
+            let lines = data.split("\n");
+            let outHTML = "";
+            for (let i = 0; i < numrows && i < lines.length; i++) {
+                outHTML += `<div>${lines[i]}</div>`;
+            }
+            document.getElementById("Output").innerHTML = outHTML;
+        }
+    </script>
+</body>
+</html>

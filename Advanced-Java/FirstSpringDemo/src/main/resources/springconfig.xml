@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+  http://www.springframework.org/schema/beans
+https://www.springframework.org/schema/beans/spring-beans.xsd
+  http://www.springframework.org/schema/context
+https://www.springframework.org/schema/context/spring-context.xsd">
+
+<!-- calls default constructor of HelloWorld class -->
+<bean id="i" class="com.demo.beans.Intro">
+</bean>
+
+<bean id="stud1" class="com.demo.beans.Student">
+<property name="rollno" value="100"></property>
+<property name="sname" value="Virat"></property>
+<property name="marks" value="78"></property>
+<property name="skill" value="Springboot"></property>
+<property name="intro"  ref="i"></property>
+</bean>
+
+<bean id="stud2" class="com.demo.beans.Student">
+<property name="rollno" value="101"></property>
+<property name="sname" value="Shrirang"></property>
+<property name="marks" value="83"></property>
+<property name="skill" value="Data Analytics"></property>
+<property name="intro"  ref="i"></property>
+</bean>
+
+<bean id="stud3" class="com.demo.beans.Student">
+<property name="rollno" value="103"></property>
+<property name="sname" value="shruti"></property>
+<property name="marks" value="56"></property>
+<property name="skill" value="C++"></property>
+<property name="intro"  ref="i"></property>
+</bean>
+
+<bean id="stud4" class="com.demo.beans.Student">
+<property name="rollno" value="104"></property>
+<property name="sname" value="Rohit"></property>
+<property name="marks" value="93"></property>
+<property name="skill" value="Front End"></property>
+<property name="intro"  ref="i"></property>
+
+</bean>
+</beans>
